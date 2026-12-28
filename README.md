@@ -1,0 +1,1 @@
+If in looking at these solutions anything erroneous comes to your attention and you would like to let me know, please open a pull request, or contact me [on Discord](https://discord.com/users/247492668131770369)!
